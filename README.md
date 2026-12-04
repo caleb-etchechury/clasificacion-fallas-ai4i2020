@@ -4,9 +4,9 @@
 
 ## Por qué este proyecto
 
-En una experiencia de trabajo vi problemas repetidos en unas piezas a los que no les pusimos atención: pensamos que eran los operadores. Después resultó que una flecha cardán, en la zona de un rodamiento, tenía un desfase en sus ángulos. Tardamos mucho en corregirlo y se tuvo que retrabajar todo.
+En un trabajo anterior vi un problema que se repetía en unas piezas. Al principio lo atribuimos a la operación y no lo investigamos a fondo. La causa era un desfase en los ángulos de la flecha cardán encargada de mover una banda que pasaba por un rodillo de lijado. Corregirlo tardó y obligó a retrabajar.
 
-Desde entonces me interesa cómo detectar antes las señales de un problema. Este proyecto es un ejercicio de aprendizaje sobre eso. **No modela ese caso**: el dataset no incluye vibración ni alineación.
+La lección que me quedó: una falla repetida es una señal que conviene investigar a tiempo, antes de asumir que es error de quien opera. Este proyecto es un ejercicio de aprendizaje sobre cómo usar datos para detectar señales así. **No modela ese caso**: el dataset no incluye vibración ni alineación.
 
 ## Datos
 
@@ -34,7 +34,7 @@ Datos de prueba (2,000 registros, 68 fallas), con variables físicas:
 
 | Alarma | Fallas detectadas | Falsas alarmas |
 |---|---|---|
-| 50 % | 56 | cerca de 5 |
+| 50 % | 56 | 5 |
 | 30 % | 58 | 27 |
 
 El nivel de 30 % se eligió con cifras de costo **inventadas** (revisión de 0.25 h, paro de 4 h) y la ventaja sobre 50 % es muy pequeña.
